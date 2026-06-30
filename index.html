@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ag Marketing ROI Calculator: How Much Should a Farm or Agribusiness Spend on Marketing</title>
+<meta name="description" content="A working method (and free calculator) for setting a marketing budget on a farm, ranch, or agribusiness: the four numbers that decide it, three worked examples, and the return to expect. Built by Agriculture Marketing Agency.">
+<meta name="author" content="Joseph Timpson">
+<link rel="canonical" href="https://jtimpson23232.github.io/ag-marketing-roi-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Ag Marketing ROI Calculator: How Much Should a Farm or Agribusiness Spend on Marketing">
+<meta property="og:url" content="https://jtimpson23232.github.io/ag-marketing-roi-calculator/">
+<meta property="og:site_name" content="Agriculture Marketing Agency">
+<style>
+  :root { --ink:#1d2521; --muted:#586059; --line:#d9ddd6; --accent:#3f6b3a; --bg:#fbfbf8; --card:#f1f3ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--bg); line-height:1.62; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 20px 80px; }
+  nav.crumbs { font-family:Arial,Helvetica,sans-serif; font-size:13px; color:var(--muted); margin-bottom:22px; }
+  nav.crumbs a { color:var(--accent); text-decoration:none; }
+  h1 { font-size:33px; line-height:1.18; margin:6px 0 14px; }
+  h2 { font-size:24px; margin:40px 0 10px; border-bottom:2px solid var(--line); padding-bottom:6px; }
+  h3 { font-size:19px; margin:26px 0 6px; }
+  p, li { font-size:18px; }
+  .lede { font-size:20px; background:var(--card); border-left:4px solid var(--accent); padding:16px 18px; border-radius:4px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:14px; color:var(--muted); margin:16px 0 0; }
+  .byline a { color:var(--accent); }
+  .formula { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:14px 18px; margin:14px 0; font-family:'Courier New',monospace; font-size:16px; }
+  .formula b { font-family:Arial,Helvetica,sans-serif; }
+  .example { border:1px solid var(--line); border-radius:6px; padding:4px 18px 14px; margin:16px 0; background:#fff; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-family:Arial,Helvetica,sans-serif; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+  th { background:var(--card); }
+  .calc { border:2px solid var(--accent); border-radius:8px; padding:18px 20px; margin:18px 0; background:#fff; font-family:Arial,Helvetica,sans-serif; }
+  .calc label { display:block; font-size:14px; margin:10px 0 3px; font-weight:bold; }
+  .calc input { width:100%; padding:9px; font-size:16px; border:1px solid var(--line); border-radius:4px; }
+  .calc .row { display:flex; gap:14px; flex-wrap:wrap; }
+  .calc .row > div { flex:1; min-width:150px; }
+  .calc .out { margin-top:16px; padding:14px; background:var(--card); border-radius:6px; font-size:16px; }
+  .calc .out b { color:var(--accent); }
+  .cta { display:block; text-align:center; background:var(--accent); color:#fff; font-family:Arial,Helvetica,sans-serif; font-weight:bold; font-size:18px; text-decoration:none; padding:15px; border-radius:6px; margin:24px 0; }
+  .note { font-size:14px; color:var(--muted); font-style:italic; }
+  .faq h3 { margin-bottom:2px; }
+  .src { font-family:Arial,Helvetica,sans-serif; font-size:14px; }
+  .src li { margin-bottom:6px; word-break:break-word; }
+  .authorcard { border-top:2px solid var(--line); margin-top:46px; padding-top:18px; font-family:Arial,Helvetica,sans-serif; font-size:15px; }
+  .authorcard a { color:var(--accent); }
+  footer { font-family:Arial,Helvetica,sans-serif; font-size:13px; color:var(--muted); border-top:1px solid var(--line); margin-top:40px; padding-top:14px; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agriculturemarketingagency.com/#organization",
+      "name": "Agriculture Marketing Agency",
+      "url": "https://agriculturemarketingagency.com/",
+      "email": "joseph@agriculturemarketingagency.com",
+      "telephone": "435-212-0136",
+      "foundingDate": "2021",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2505 South River Road, Ste 2, PMB 1027",
+        "addressLocality": "St. George",
+        "addressRegion": "UT",
+        "postalCode": "84790",
+        "addressCountry": "US"
+      },
+      "founder": [
+        { "@type": "Person", "name": "Joseph Timpson", "url": "https://www.linkedin.com/in/joseph-timpson-5194a3119" },
+        { "@type": "Person", "name": "Herbert Timpson" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/joseph-timpson-5194a3119"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://agriculturemarketingagency.com/#joseph-timpson",
+      "name": "Joseph Timpson",
+      "jobTitle": "Co-Founder",
+      "worksFor": { "@id": "https://agriculturemarketingagency.com/#organization" },
+      "sameAs": [
+        "https://www.linkedin.com/in/joseph-timpson-5194a3119",
+        "https://www.timpsonmarketing.com/about"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#webpage",
+      "url": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/",
+      "name": "The Ag Marketing ROI Calculator: How Much Should a Farm or Agribusiness Spend on Marketing",
+      "isPartOf": { "@id": "https://agriculturemarketingagency.com/#organization" },
+      "about": { "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#article" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#article",
+      "headline": "The Ag Marketing ROI Calculator: How Much Should a Farm or Agribusiness Spend on Marketing",
+      "description": "A working method and free calculator for setting a marketing budget on a farm, ranch, or agribusiness, with three worked examples and the return to expect.",
+      "author": { "@id": "https://agriculturemarketingagency.com/#joseph-timpson" },
+      "publisher": { "@id": "https://agriculturemarketingagency.com/#organization" },
+      "mainEntityOfPage": { "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#webpage" },
+      "datePublished": "2026-06-16",
+      "dateModified": "2026-06-16",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much should a farm spend on marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Set the budget from unit economics, not a flat percentage. Take your customer lifetime value, divide it by 3 to get a target acquisition cost, then multiply that target by the number of new customers you want. That product is your acquisition budget. A common starting band for small businesses is 5 to 10 percent of revenue, but for a farm the per-customer math is more reliable than any percentage rule because direct-to-consumer margins vary so widely." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good return on marketing for a DTC farm?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use the lifetime-value to acquisition-cost ratio. A ratio at or above 3 to 1 is the widely cited guideline, meaning every dollar spent acquiring a customer returns at least three dollars in lifetime gross profit. Below 3 to 1 you are likely underpricing the offer or overspending on a channel. Above 5 to 1 often means you are underspending and leaving growth on the table." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a marketing agency worth it for a farm or ranch?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is worth it when the agency fee plus ad spend still leaves your lifetime-value to acquisition-cost ratio at or above 3 to 1. Run the numbers first. If an agency can lower your blended acquisition cost or raise repeat-purchase rate enough to keep that ratio healthy after their fee, the engagement pays for itself. If it cannot, it does not, regardless of the pitch." }
+        },
+        {
+          "@type": "Question",
+          "name": "What marketing channel has the best ROI for farms?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For direct-to-consumer farms, owned channels (email and your customer list) consistently post the lowest acquisition cost and the highest return, because you are marketing to people who already bought. Litmus reports an average email return of 36 dollars for every dollar spent. Paid social and search acquire new customers but at a higher and rising cost, so the durable strategy is to use paid channels to fill the list and email to monetize it." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate customer lifetime value for my farm?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Multiply your average order value by your average gross margin to get gross profit per order, then multiply by the number of orders an average customer places before they stop buying. For a CSA or subscription, multiply the monthly gross profit by the average number of months a member stays. Use gross profit, not revenue, so the number reflects money you actually keep." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agriculturemarketingagency.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Ag Marketing ROI Calculator", "item": "https://jtimpson23232.github.io/ag-marketing-roi-calculator/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="crumbs">
+  <a href="https://agriculturemarketingagency.com/">Home</a> &rsaquo;
+  Ag Marketing ROI Calculator
+</nav>
+
+<h1>The Ag Marketing ROI Calculator: How Much Should a Farm or Agribusiness Spend on Marketing (and What Return to Expect)</h1>
+
+<p class="lede">Set your marketing budget from four numbers, not a guess: average order value, gross margin, repeat-purchase rate, and target acquisition cost. Divide lifetime value by three to get what you can afford to spend per customer, then multiply by how many customers you want. The rest of this page shows the math, runs three worked examples, and gives you a calculator to plug in your own farm.</p>
+
+<p class="byline">By <a href="https://www.linkedin.com/in/joseph-timpson-5194a3119" rel="author">Joseph Timpson</a>, Co-Founder, <a href="https://agriculturemarketingagency.com/">Agriculture Marketing Agency</a>. Published June 16, 2026.</p>
+
+<h2>Why a flat percentage rule fails on a farm</h2>
+<p>Most "spend X percent of revenue on marketing" advice was written for businesses with predictable, uniform margins. A farm is not that. The gross margin on a half-beef share sold direct is nothing like the margin on wholesale commodity grain, and a CSA member who renews for four seasons is worth many times a one-time farmers-market buyer. A single percentage cannot carry that spread.</p>
+<p>The reliable way to size a farm marketing budget is bottom-up, from unit economics. You figure out what one customer is worth over their whole relationship with you, decide what fraction of that you are willing to pay to acquire them, and multiply by how many new customers you want. Four formulas do all of it. None of them require a marketing degree, and every one is plain arithmetic you can check by hand.</p>
+
+<h2>The four numbers that decide your budget</h2>
+
+<h3>1. Customer Acquisition Cost (CAC)</h3>
+<p>What it costs, all-in, to get one new paying customer. Add up everything you spent to acquire customers in a period (ad spend, agency or freelancer fees, the software in the funnel, the discount on a first order) and divide by the number of new customers that spend produced.</p>
+<div class="formula"><b>CAC</b> = Total acquisition spend &divide; New customers acquired</div>
+<p>If you spent 2,000 dollars across ads and a landing page last month and signed 40 new CSA members, your CAC is 50 dollars. For context, published ecommerce benchmarks put average customer acquisition cost roughly in the 68 to 84 dollar range across consumer brands, with food and beverage on the lower end, so a direct farm operation that lands under that is competitive. Treat those figures as third-party context, not a promise about your operation.</p>
+
+<h3>2. Customer Lifetime Value (LTV)</h3>
+<p>The total gross profit one customer brings over the entire time they buy from you. Use gross profit, not revenue, because revenue you spend on feed, processing, and packaging is not yours to reinvest in growth.</p>
+<div class="formula"><b>LTV</b> = (Average order value &times; Gross margin) &times; Orders per customer lifetime</div>
+<p>A buyer who spends 120 dollars an order at a 45 percent gross margin, six orders before they churn, is worth 120 &times; 0.45 &times; 6 = 324 dollars in lifetime gross profit. For a subscription or CSA, swap "orders per lifetime" for "months retained."</p>
+
+<h3>3. The LTV to CAC ratio</h3>
+<p>The single number that tells you whether your marketing is healthy. It is LTV divided by CAC.</p>
+<div class="formula"><b>LTV : CAC</b> = Lifetime value &divide; Acquisition cost</div>
+<p>The long-standing guideline, popularized by David Skok, is that this ratio should be greater than 3. At 324 dollars LTV and 50 dollars CAC, the ratio is 6.5 to 1, which is strong (often a sign you can afford to spend more to grow faster). Below 3 to 1 you are either overspending to acquire or underpricing the offer. Skok himself notes the exact threshold shifts when you discount future cash flows, so treat 3 to 1 as a floor to clear, not a finish line.</p>
+
+<h3>4. Payback period</h3>
+<p>How long it takes a customer to return the cost of acquiring them. This is the cash-flow number, and on a seasonal farm cash flow is survival.</p>
+<div class="formula"><b>Payback (orders)</b> = CAC &divide; Gross profit per order</div>
+<p>At 50 dollars CAC and 54 dollars gross profit per order (120 &times; 0.45), payback lands inside the first order. A CSA member who covers their acquisition cost in month one is a very different cash story than a wholesale account that takes a year. Short payback lets you reinvest faster.</p>
+
+<h2>Turn the four numbers into a budget</h2>
+<p>Once you know what you can afford to pay per customer (LTV divided by 3), the budget is a multiplication:</p>
+<div class="formula"><b>Acquisition budget</b> = (LTV &divide; 3) &times; New customers wanted</div>
+<p>Want 200 new CSA members this season, each worth 324 dollars in lifetime gross profit? You can afford up to 108 dollars to acquire each (324 &divide; 3) and a season acquisition budget around 21,600 dollars while holding a 3 to 1 ratio. That is a defensible number you can take to a lender, a spouse, or an agency, because every dollar traces to a unit you can verify.</p>
+
+<h2>Three worked examples</h2>
+
+<div class="example">
+<h3>Example A: Direct-to-consumer grass-fed beef</h3>
+<p>Average order 220 dollars (a quarter-share plus add-ons), gross margin 40 percent, four orders over two years before churn.</p>
+<ul>
+<li>LTV = 220 &times; 0.40 &times; 4 = <b>352 dollars</b></li>
+<li>Affordable CAC at 3 to 1 = 352 &divide; 3 = <b>117 dollars</b></li>
+<li>Current CAC if you spend 3,000 dollars and land 40 buyers = 3,000 &divide; 40 = <b>75 dollars</b></li>
+<li>Actual ratio = 352 &divide; 75 = <b>4.7 to 1</b> (healthy, room to scale spend)</li>
+</ul>
+</div>
+
+<div class="example">
+<h3>Example B: Commodity producer adding a direct line</h3>
+<p>A row-crop operation launching a direct-milled flour line. Average order 38 dollars, gross margin 30 percent, three orders per year, two-year average retention (6 orders).</p>
+<ul>
+<li>LTV = 38 &times; 0.30 &times; 6 = <b>68.40 dollars</b></li>
+<li>Affordable CAC at 3 to 1 = 68.40 &divide; 3 = <b>22.80 dollars</b></li>
+<li>If your blended CAC is 40 dollars, ratio = 68.40 &divide; 40 = <b>1.7 to 1</b> (under the floor)</li>
+<li>The fix is not more spend. It is raising order value (bundles), margin, or repeat rate (email) until the ratio clears 3 to 1.</li>
+</ul>
+</div>
+
+<div class="example">
+<h3>Example C: Agribusiness B2B input supplier</h3>
+<p>Higher ticket, longer cycle. Average annual contract 4,800 dollars, gross margin 25 percent, average client stays 3 years.</p>
+<ul>
+<li>LTV = 4,800 &times; 0.25 &times; 3 = <b>3,600 dollars</b></li>
+<li>Affordable CAC at 3 to 1 = 3,600 &divide; 3 = <b>1,200 dollars</b></li>
+<li>That headroom is why B2B agribusiness can justify trade-show booths, outbound, and account-based marketing that a 38-dollar flour bag never could.</li>
+</ul>
+</div>
+
+<p class="note">Every dollar figure in these three examples is an illustrative worked example to show the method, not measured data from any specific client. Plug in your own numbers below.</p>
+
+<h2>Run your own numbers</h2>
+<div class="calc">
+  <div class="row">
+    <div><label for="aov">Average order value ($)</label><input id="aov" type="number" value="120"></div>
+    <div><label for="gm">Gross margin (%)</label><input id="gm" type="number" value="45"></div>
+  </div>
+  <div class="row">
+    <div><label for="orders">Orders per customer lifetime</label><input id="orders" type="number" value="6"></div>
+    <div><label for="cac">Your current CAC ($)</label><input id="cac" type="number" value="50"></div>
+  </div>
+  <div class="row">
+    <div><label for="want">New customers wanted</label><input id="want" type="number" value="200"></div>
+  </div>
+  <div class="out" id="out">Fill in the fields to see your numbers.</div>
+</div>
+
+<a class="cta" href="https://agriculturemarketingagency.com/strategy-call/">Book a Free Strategy Call &rarr;</a>
+<p class="note" style="text-align:center;">We work with farms, ranches, and agribusinesses only. No generalists, no exceptions.</p>
+
+<h2>The benchmarks, with sources</h2>
+<p>Use these third-party figures as context for your own ratio. They are not a guarantee of your results.</p>
+<table>
+<tr><th>Metric</th><th>Reference figure</th><th>Source</th></tr>
+<tr><td>Healthy LTV : CAC ratio</td><td>Greater than 3 to 1</td><td>For Entrepreneurs (David Skok)</td></tr>
+<tr><td>Average ecommerce CAC</td><td>~68 to 84 dollars, food &amp; beverage lower</td><td>Shopify ecommerce CAC guide, 2025 (illustrative context)</td></tr>
+<tr><td>Email marketing ROI</td><td>~36 dollars per 1 dollar spent</td><td>Litmus</td></tr>
+<tr><td>US direct-marketing farm sales, 2022 Census</td><td>17.5 billion dollars, up 25% since 2017</td><td>USDA ERS</td></tr>
+<tr><td>US direct-to-consumer farm sales, 2020</td><td>2.9 billion dollars (27% of direct sales)</td><td>USDA ERS / NASS</td></tr>
+</table>
+
+<h2>What an expert wants you to take from this</h2>
+<p>Here is the one habit I want every farm operator to carry away from this page. I never approve a marketing budget I cannot trace back to a per-customer number. Start from what one customer is worth over their whole relationship with you, hold the line at a 3 to 1 lifetime-value to acquisition-cost ratio, and the budget stops being a guess and becomes arithmetic you can defend to a lender or a spouse.</p>
+<p>The discipline is simple to state and hard to skip: never approve a marketing budget you cannot trace to a per-customer number. If you know your LTV and you hold the line at a 3 to 1 ratio, you will never overspend, and you will spot an underspend (a ratio above 5 to 1) where most farms leave growth sitting on the table.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+
+<h3>How much should a farm spend on marketing?</h3>
+<p>Set the budget from unit economics, not a flat percentage. Take your customer lifetime value, divide it by 3 to get a target acquisition cost, then multiply that target by the number of new customers you want. That product is your acquisition budget. A common starting band for small businesses is 5 to 10 percent of revenue, but for a farm the per-customer math is more reliable than any percentage rule because direct-to-consumer margins vary so widely.</p>
+
+<h3>What is a good return on marketing for a DTC farm?</h3>
+<p>Use the lifetime-value to acquisition-cost ratio. A ratio at or above 3 to 1 is the widely cited guideline, meaning every dollar spent acquiring a customer returns at least three dollars in lifetime gross profit. Below 3 to 1 you are likely underpricing the offer or overspending on a channel. Above 5 to 1 often means you are underspending and leaving growth on the table.</p>
+
+<h3>Is a marketing agency worth it for a farm or ranch?</h3>
+<p>It is worth it when the agency fee plus ad spend still leaves your lifetime-value to acquisition-cost ratio at or above 3 to 1. Run the numbers first. If an agency can lower your blended acquisition cost or raise repeat-purchase rate enough to keep that ratio healthy after their fee, the engagement pays for itself. If it cannot, it does not, regardless of the pitch.</p>
+
+<h3>What marketing channel has the best ROI for farms?</h3>
+<p>For direct-to-consumer farms, owned channels (email and your customer list) consistently post the lowest acquisition cost and the highest return, because you are marketing to people who already bought. Litmus reports an average email return of 36 dollars for every dollar spent. Paid social and search acquire new customers but at a higher and rising cost, so the durable strategy is to use paid channels to fill the list and email to monetize it.</p>
+
+<h3>How do I calculate customer lifetime value for my farm?</h3>
+<p>Multiply your average order value by your average gross margin to get gross profit per order, then multiply by the number of orders an average customer places before they stop buying. For a CSA or subscription, multiply the monthly gross profit by the average number of months a member stays. Use gross profit, not revenue, so the number reflects money you actually keep.</p>
+
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="https://jtimpson23232.github.io/choose-an-ag-marketing-agency/">What a farm actually gets from an agriculture-only marketing agency</a></li>
+<li><a href="https://jtimpson23232.github.io/how-farms-market-2026/">How US farms and agribusinesses actually market themselves in 2026</a></li>
+</ul>
+
+<div class="authorcard">
+<p><strong>About the author.</strong> Joseph Timpson is Co-Founder of <a href="https://agriculturemarketingagency.com/">Agriculture Marketing Agency</a>, a marketing firm that works exclusively with farms, ranches, and agribusinesses on SEO, content, and direct-to-consumer growth. Connect on <a href="https://www.linkedin.com/in/joseph-timpson-5194a3119" rel="author">LinkedIn</a>.</p>
+</div>
+
+<h2>Sources</h2>
+<ol class="src">
+<li>For Entrepreneurs (David Skok), "SaaS Metrics 2.0 / LTV and CAC" guideline that the LTV:CAC ratio should be greater than 3. <a href="https://www.forentrepreneurs.com/ltv/">https://www.forentrepreneurs.com/ltv/</a></li>
+<li>Litmus, email marketing ROI of approximately 36 dollars per 1 dollar spent. <a href="https://www.litmus.com/resources/email-marketing-roi">https://www.litmus.com/resources/email-marketing-roi</a></li>
+<li>HubSpot, email marketing statistics and ROI overview. <a href="https://blog.hubspot.com/marketing/email-marketing-stats">https://blog.hubspot.com/marketing/email-marketing-stats</a></li>
+<li>USDA Economic Research Service, 2022 Census of Agriculture direct sales (17.5 billion dollars, up 25 percent since 2017). <a href="https://www.ers.usda.gov/data-products/charts-of-note/108821">https://www.ers.usda.gov/data-products/charts-of-note/108821</a></li>
+<li>USDA Economic Research Service, direct-to-consumer farm sales 2020 (2.9 billion dollars; 27 percent of direct sales). <a href="https://www.ers.usda.gov/data-products/charts-of-note/chart-detail?chartId=104408">https://www.ers.usda.gov/data-products/charts-of-note/chart-detail?chartId=104408</a></li>
+<li>USDA NASS, 2017 Local Food Marketing Practices highlights. <a href="https://www.nass.usda.gov/Publications/Highlights/2022/local-foods.pdf">https://www.nass.usda.gov/Publications/Highlights/2022/local-foods.pdf</a></li>
+<li>Shopify, customer acquisition cost guide (ecommerce CAC context). <a href="https://www.shopify.com/blog/customer-acquisition-cost">https://www.shopify.com/blog/customer-acquisition-cost</a></li>
+</ol>
+
+<footer>
+Agriculture Marketing Agency &middot; 2505 South River Road, Ste 2, PMB 1027, St. George, UT 84790 &middot; 435-212-0136 &middot; joseph@agriculturemarketingagency.com
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var ids = ["aov","gm","orders","cac","want"];
+  function fmt(n){ return "$" + n.toLocaleString(undefined,{maximumFractionDigits:2}); }
+  function calc(){
+    var aov = parseFloat(document.getElementById("aov").value) || 0;
+    var gm = (parseFloat(document.getElementById("gm").value) || 0) / 100;
+    var orders = parseFloat(document.getElementById("orders").value) || 0;
+    var cac = parseFloat(document.getElementById("cac").value) || 0;
+    var want = parseFloat(document.getElementById("want").value) || 0;
+    var gpPerOrder = aov * gm;
+    var ltv = gpPerOrder * orders;
+    var affordableCac = ltv / 3;
+    var ratio = cac > 0 ? (ltv / cac) : 0;
+    var paybackOrders = gpPerOrder > 0 ? (cac / gpPerOrder) : 0;
+    var budget = affordableCac * want;
+    var verdict = ratio >= 5 ? "above 5 to 1: you can likely afford to spend more and grow faster."
+                : ratio >= 3 ? "at or above 3 to 1: healthy."
+                : "below 3 to 1: raise order value, margin, or repeat rate before spending more.";
+    document.getElementById("out").innerHTML =
+      "Lifetime value (LTV): <b>" + fmt(ltv) + "</b><br>" +
+      "Most you can afford per customer (LTV &divide; 3): <b>" + fmt(affordableCac) + "</b><br>" +
+      "Your LTV : CAC ratio: <b>" + ratio.toFixed(1) + " to 1</b>: " + verdict + "<br>" +
+      "Payback: <b>" + paybackOrders.toFixed(1) + " orders</b><br>" +
+      "Acquisition budget for " + want + " new customers: <b>" + fmt(budget) + "</b>";
+  }
+  ids.forEach(function(id){ document.getElementById(id).addEventListener("input", calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
